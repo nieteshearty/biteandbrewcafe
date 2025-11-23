@@ -1,0 +1,254 @@
+================================================================================
+BITE & BREW CAFÉ - MENU ITEMS QUICK REFERENCE
+================================================================================
+
+📊 MENU SUMMARY
+================================================================================
+Total Items: 15
+Categories: 4
+Price Range: ₱120.00 - ₱300.00
+Average Price: ₱192.67
+
+================================================================================
+🍕 PIZZAS (5 Items)
+================================================================================
+
+1. Margherita Pizza                          ₱250.00
+   Classic pizza with fresh mozzarella, basil, and tomato sauce.
+
+2. Pepperoni Delight                         ₱280.00
+   Loaded with crispy pepperoni slices, melted cheese, and tomato sauce.
+
+3. Vegetarian Garden                         ₱260.00
+   Fresh vegetables including bell peppers, mushrooms, onions, olives, spinach.
+
+4. BBQ Chicken Supreme                       ₱300.00
+   Tender grilled chicken, crispy bacon, red onions, and BBQ sauce.
+
+5. Four Cheese Fusion                        ₱290.00
+   Blend of mozzarella, cheddar, feta, and parmesan cheeses.
+
+================================================================================
+🧋 ICED TEAS (4 Items)
+================================================================================
+
+6. Blueberry Basil Iced Tea                  ₱180.00
+   Black tea cold-steeped with fresh basil and muddled blueberries.
+
+7. Mango Passion Iced Tea                    ₱190.00
+   Tropical mango and passion fruit flavors with chilled green tea.
+
+8. Lemon Mint Cooler                         ₱170.00
+   Crisp lemon juice, fresh mint leaves, and cold-brewed tea.
+
+9. Strawberry Hibiscus Blend                 ₱185.00
+   Tart hibiscus tea infused with fresh strawberries and vanilla.
+
+================================================================================
+☕ CAFÉ DRINKS (4 Items)
+================================================================================
+
+10. The "Dirty Chai" Float                   ₱150.00
+    Spiced masala chai ice latte with espresso and vanilla ice cream.
+
+11. Caramel Macchiato                        ₱140.00
+    Rich espresso topped with steamed milk and caramel sauce.
+
+12. Vanilla Latte Delight                    ₱130.00
+    Smooth espresso with velvety steamed milk and Madagascar vanilla.
+
+13. Mocha Chocolate Dream                    ₱160.00
+    Bold espresso blended with rich chocolate and creamy milk.
+
+================================================================================
+🥤 BEVERAGES (2 Items)
+================================================================================
+
+14. Fresh Orange Juice                       ₱120.00
+    Freshly squeezed orange juice from premium oranges.
+
+15. Iced Chocolate Shake                     ₱175.00
+    Creamy chocolate shake with ice cream and whipped cream.
+
+================================================================================
+📊 PRICE BREAKDOWN
+================================================================================
+
+Budget Items (₱120-₱150):
+  - Fresh Orange Juice: ₱120.00
+  - Vanilla Latte Delight: ₱130.00
+  - Caramel Macchiato: ₱140.00
+  - The "Dirty Chai" Float: ₱150.00
+
+Mid-Range Items (₱160-₱190):
+  - Mocha Chocolate Dream: ₱160.00
+  - Lemon Mint Cooler: ₱170.00
+  - Iced Chocolate Shake: ₱175.00
+  - Blueberry Basil Iced Tea: ₱180.00
+  - Strawberry Hibiscus Blend: ₱185.00
+  - Mango Passion Iced Tea: ₱190.00
+
+Premium Items (₱250-₱300):
+  - Margherita Pizza: ₱250.00
+  - Vegetarian Garden: ₱260.00
+  - Pepperoni Delight: ₱280.00
+  - Four Cheese Fusion: ₱290.00
+  - BBQ Chicken Supreme: ₱300.00
+
+================================================================================
+🎯 CATEGORY BREAKDOWN
+================================================================================
+
+Pizza: 5 items (33%)
+  - Price Range: ₱250 - ₱300
+  - Average: ₱276.00
+
+Iced Tea: 4 items (27%)
+  - Price Range: ₱170 - ₱190
+  - Average: ₱181.25
+
+Café: 4 items (27%)
+  - Price Range: ₱130 - ₱160
+  - Average: ₱145.00
+
+Beverages: 2 items (13%)
+  - Price Range: ₱120 - ₱175
+  - Average: ₱147.50
+
+================================================================================
+🚀 HOW TO INSERT MENU ITEMS
+================================================================================
+
+METHOD 1: BULK INSERT PAGE (RECOMMENDED)
+1. Log in to Admin Panel
+2. Click "Manage Menu"
+3. Look for "Bulk Insert Menu Items" option
+4. Click "Insert All Items" button
+5. Verify items appear in menu list
+
+METHOD 2: SQL SCRIPT
+1. Open phpMyAdmin
+2. Select bite_and_brew_cafe database
+3. Go to SQL tab
+4. Copy content from INSERT_MENU_ITEMS.sql
+5. Paste and execute
+
+METHOD 3: MANUAL ADDITION
+1. Log in to Admin Panel
+2. Click "Manage Menu"
+3. Click "Add New Item"
+4. Fill in each field
+5. Click "Add Item"
+6. Repeat for each item
+
+================================================================================
+📁 FILES PROVIDED
+================================================================================
+
+1. INSERT_MENU_ITEMS.sql
+   - SQL script with all 15 items
+   - Can be imported directly into database
+   - Location: /INSERT_MENU_ITEMS.sql
+
+2. bulk_insert_menu.php
+   - PHP page for bulk insertion
+   - User-friendly interface
+   - Shows all items before insertion
+   - Location: /admin/bulk_insert_menu.php
+
+3. MENU_ITEMS_GUIDE.md
+   - Detailed documentation
+   - Item descriptions and prices
+   - Management instructions
+   - Location: /MENU_ITEMS_GUIDE.md
+
+4. MENU_ITEMS_QUICK_REFERENCE.txt
+   - Quick lookup guide
+   - Price breakdown
+   - Category information
+   - Location: /MENU_ITEMS_QUICK_REFERENCE.txt
+
+================================================================================
+✅ VERIFICATION CHECKLIST
+================================================================================
+
+After inserting items, verify:
+
+□ All 15 items appear in "Manage Menu"
+□ Prices are correct (₱120 - ₱300)
+□ Categories are properly assigned
+□ Descriptions display correctly
+□ Items appear on public menu page
+□ Items can be added to cart
+□ Edit/Delete functions work
+□ No duplicate items exist
+□ All categories are represented
+
+================================================================================
+💡 TIPS
+================================================================================
+
+1. BACKUP DATABASE
+   - Always backup before bulk operations
+   - Use phpMyAdmin export feature
+
+2. VERIFY PRICES
+   - Check prices match your business model
+   - Update if needed in Manage Menu
+
+3. ADD IMAGES
+   - Consider adding item images
+   - Improves user experience
+   - Can be done in Manage Menu
+
+4. MONITOR POPULARITY
+   - Track which items sell best
+   - Adjust menu based on sales
+   - Add seasonal items regularly
+
+5. KEEP DESCRIPTIONS UPDATED
+   - Update descriptions seasonally
+   - Highlight special ingredients
+   - Keep descriptions concise
+
+================================================================================
+🔐 DATABASE INFORMATION
+================================================================================
+
+Table: menu_items
+Fields:
+  - item_id (INT, Primary Key, Auto Increment)
+  - name (VARCHAR 255)
+  - description (TEXT)
+  - price (DECIMAL 10,2)
+  - category (VARCHAR 100)
+  - created_at (TIMESTAMP)
+
+Sample Query:
+  SELECT * FROM menu_items ORDER BY category, price;
+
+================================================================================
+📞 TROUBLESHOOTING
+================================================================================
+
+ITEMS NOT APPEARING:
+1. Check database connection
+2. Verify items table exists
+3. Check for SQL errors
+4. Clear browser cache
+
+PRICES SHOWING INCORRECTLY:
+1. Check price format (should be decimal)
+2. Verify currency symbol in display
+3. Check formatting in menu.php
+
+DUPLICATE ITEMS:
+1. Check for duplicate entries
+2. Delete duplicates from Manage Menu
+3. Re-run insertion if needed
+
+================================================================================
+Status: ✅ COMPLETE - 15 MENU ITEMS READY
+Last Updated: November 22, 2025
+Version: 1.0 - Initial Menu Items
+================================================================================

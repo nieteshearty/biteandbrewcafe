@@ -1,0 +1,201 @@
+╔════════════════════════════════════════════════════════════════╗
+║     BITE & BREW CAFÉ - EXPANDED MENU INSTALLATION GUIDE        ║
+╚════════════════════════════════════════════════════════════════╝
+
+📋 QUICK START - 3 SIMPLE STEPS:
+
+STEP 1: ADD THE EXPANDED MENU
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. Open your browser
+2. Go to: http://localhost/bite_and_brew_cafe/add_more_menu_items.php
+3. Wait for the script to complete
+4. You'll see a summary of added items
+
+Expected Results:
+✓ 38 new items added
+✓ 51 total items in menu
+✓ 6 categories available
+✓ Success messages displayed
+
+
+STEP 2: VIEW THE EXPANDED MENU
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. Go to: http://localhost/bite_and_brew_cafe/
+2. Scroll down to "Our Menu"
+3. See all 51 items organized by category
+4. Each item shows:
+   - Image
+   - Name
+   - Description
+   - Price
+   - Add to Cart button
+
+
+STEP 3: MANAGE IN ADMIN PANEL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. Go to: http://localhost/bite_and_brew_cafe/admin/admin_login.php
+2. Login with:
+   - Username: admin
+   - Password: 123
+3. Click "Manage Menu"
+4. View all 51 items
+5. Edit, delete, or add more items
+
+
+═══════════════════════════════════════════════════════════════════
+
+📊 MENU BREAKDOWN:
+
+🍕 PIZZAS (10 items)
+   - Pepperoni Classic - ₱299
+   - Four Cheese Overload - ₱349
+   - Hawaiian Supreme - ₱329
+   - BBQ Chicken Pizza - ₱339
+   - Veggie Delight - ₱279
+   - Meat Lovers Supreme - ₱379
+   - Spicy Jalapeño - ₱309
+   - Mushroom Truffle - ₱359
+   - Seafood Delight - ₱399
+
+🍝 PASTA (10 items)
+   - Creamy Alfredo - ₱249
+   - Spaghetti Bolognese - ₱259
+   - Pesto Basil Pasta - ₱269
+   - Carbonara Special - ₱279
+   - Aglio e Olio - ₱239
+   - Seafood Pasta - ₱319
+   - Lasagna Classico - ₱289
+   - Ravioli Ricotta - ₱269
+   - Fettuccine Marinara - ₱249
+
+🥗 APPETIZERS (5 items)
+   - Garlic Bread - ₱89
+   - Mozzarella Sticks - ₱119
+   - Chicken Wings - ₱149
+   - Bruschetta - ₱99
+   - Calamari Rings - ₱159
+
+🥗 SALADS (4 items)
+   - Caesar Salad - ₱129
+   - Greek Salad - ₱139
+   - Garden Fresh Salad - ₱119
+   - Caprese Salad - ₱149
+
+🍰 DESSERTS (5 items)
+   - Chocolate Cake - ₱99
+   - Tiramisu - ₱109
+   - Cheesecake - ₱119
+   - Brownie Sundae - ₱129
+   - Panna Cotta - ₱99
+
+☕ BEVERAGES (17 items)
+   - Espresso - ₱69
+   - Cappuccino - ₱89
+   - Americano - ₱79
+   - Flat White - ₱99
+   - Iced Coffee - ₱89
+   - Vanilla Latte - ₱109
+   - Hazelnut Cappuccino - ₱119
+   - Iced Matcha Latte - ₱129
+   - Mango Smoothie - ₱119
+   - Berry Blast Smoothie - ₱129
+   - Iced Tea - ₱79
+   - Mango Juice - ₱89
+   - Orange Juice - ₱89
+   - Iced Caramel Macchiato - ₱129
+   - Mocha Latte - ₱139
+   - Classic Milk Tea - ₱99
+   - Strawberry Lemonade - ₱109
+
+═══════════════════════════════════════════════════════════════════
+
+✨ FEATURES:
+
+✓ 51 total menu items
+✓ 6 food categories
+✓ Price range: ₱69 - ₱399
+✓ Featured items marked
+✓ Professional card layout
+✓ Responsive design
+✓ Easy admin management
+✓ Add to Cart functionality
+✓ Beautiful presentation
+
+═══════════════════════════════════════════════════════════════════
+
+🎯 WHAT'S NEW:
+
+NEW CATEGORIES:
+• Appetizers (5 items)
+• Salads (4 items)
+• Desserts (5 items)
+
+NEW PIZZAS:
+• Veggie Delight
+• Meat Lovers Supreme
+• Spicy Jalapeño
+• Mushroom Truffle
+• Seafood Delight
+
+NEW PASTA:
+• Aglio e Olio
+• Seafood Pasta
+• Lasagna Classico
+• Ravioli Ricotta
+• Fettuccine Marinara
+
+NEW BEVERAGES:
+• Espresso, Cappuccino, Americano
+• Flat White, Iced Coffee
+• Vanilla Latte, Hazelnut Cappuccino
+• Iced Matcha Latte
+• Mango & Berry Smoothies
+• Iced Tea, Mango Juice, Orange Juice
+
+═══════════════════════════════════════════════════════════════════
+
+📝 NOTES:
+
+• All items are automatically added to database
+• Duplicates are automatically skipped
+• Featured items are marked with ⭐
+• All items have descriptions
+• Prices are in Philippine Pesos (₱)
+• Admin can edit/delete/add items anytime
+• Menu updates in real-time
+
+═══════════════════════════════════════════════════════════════════
+
+🆘 TROUBLESHOOTING:
+
+If items don't appear:
+1. Clear browser cache (Ctrl+Shift+Delete)
+2. Hard refresh page (Ctrl+Shift+R)
+3. Check database connection
+4. Run add_more_menu_items.php again
+
+If you get errors:
+1. Check file permissions
+2. Verify database is running
+3. Check PHP version (7.0+)
+4. Review error messages
+
+═══════════════════════════════════════════════════════════════════
+
+📞 SUPPORT:
+
+For more information, see:
+• EXPANDED_MENU.md - Complete menu details
+• UI_MODERNIZATION_GUIDE.md - Design guide
+• QUICK_START.md - Getting started
+
+═══════════════════════════════════════════════════════════════════
+
+✅ YOU'RE ALL SET!
+
+Your Bite & Brew Café now has a complete, diverse menu with
+51 items across 6 categories. Customers will love the variety!
+
+Happy serving! 🍕☕🍝
+
+═══════════════════════════════════════════════════════════════════

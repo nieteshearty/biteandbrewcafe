@@ -1,0 +1,308 @@
+================================================================================
+BITE & BREW CAFÉ - FOOD ITEMS QUICK REFERENCE
+================================================================================
+
+📊 MENU SUMMARY
+================================================================================
+Total Items: 14
+Categories: 4
+Price Range: ₱120.00 - ₱450.00
+Average Price: ₱261.43
+
+================================================================================
+🥒 APPETIZERS (3 Items)
+================================================================================
+
+1. Garlic Bread Platter                      ₱120.00
+   Crispy toasted bread with garlic butter and parsley.
+
+2. Mozzarella Sticks                         ₱140.00
+   Golden-fried mozzarella with marinara and ranch dips.
+
+3. Chicken Wings Combo                       ₱180.00
+   Tender wings in Buffalo, BBQ, or Honey Garlic sauce.
+
+================================================================================
+🍽️ MAIN COURSES (6 Items)
+================================================================================
+
+4. Grilled Salmon Fillet                     ₱420.00
+   Fresh salmon with lemon butter sauce, veggies, and rice.
+
+5. Beef Steak with Mushroom Sauce            ₱450.00
+   Premium steak with mushroom cream, potatoes, and asparagus.
+
+6. Chicken Alfredo Pasta                     ₱320.00
+   Grilled chicken over fettuccine in creamy Alfredo sauce.
+
+7. Shrimp Pad Thai                           ₱350.00
+   Shrimp stir-fried with noodles, peanuts, and tamarind sauce.
+
+8. Vegetarian Buddha Bowl                    ₱280.00
+   Quinoa, chickpeas, sweet potato, kale, avocado, tahini.
+
+9. Crispy Fried Chicken                      ₱300.00
+   Golden-fried chicken with coleslaw, fries, and sauce.
+
+================================================================================
+🥪 SANDWICHES & WRAPS (3 Items)
+================================================================================
+
+10. Classic Club Sandwich                    ₱220.00
+    Triple-layered with turkey, bacon, lettuce, tomato.
+
+11. Grilled Cheese & Tomato                  ₱180.00
+    Melted cheddar and Swiss with fresh tomato, tomato soup.
+
+12. Spicy Chicken Wrap                       ₱210.00
+    Grilled chicken with jalapeños, pepper jack, chipotle mayo.
+
+================================================================================
+🍰 DESSERTS (2 Items)
+================================================================================
+
+13. Chocolate Lava Cake                      ₱150.00
+    Warm chocolate cake with molten center and ice cream.
+
+14. Cheesecake Slice                         ₱140.00
+    New York-style cheesecake with graham crust and berries.
+
+================================================================================
+📊 PRICE BREAKDOWN
+================================================================================
+
+Budget Items (₱120-₱150):
+  - Garlic Bread Platter: ₱120.00
+  - Mozzarella Sticks: ₱140.00
+  - Cheesecake Slice: ₱140.00
+  - Chocolate Lava Cake: ₱150.00
+
+Mid-Range Items (₱180-₱220):
+  - Chicken Wings Combo: ₱180.00
+  - Grilled Cheese & Tomato: ₱180.00
+  - Spicy Chicken Wrap: ₱210.00
+  - Classic Club Sandwich: ₱220.00
+
+Premium Items (₱280-₱450):
+  - Vegetarian Buddha Bowl: ₱280.00
+  - Crispy Fried Chicken: ₱300.00
+  - Chicken Alfredo Pasta: ₱320.00
+  - Shrimp Pad Thai: ₱350.00
+  - Grilled Salmon Fillet: ₱420.00
+  - Beef Steak with Mushroom Sauce: ₱450.00
+
+================================================================================
+🎯 CATEGORY BREAKDOWN
+================================================================================
+
+Appetizers: 3 items (21%)
+  - Price Range: ₱120 - ₱180
+  - Average: ₱146.67
+  - Best For: Sharing, Starters
+
+Main Course: 6 items (43%)
+  - Price Range: ₱280 - ₱450
+  - Average: ₱350.00
+  - Best For: Full meals, Dining
+
+Sandwiches: 3 items (21%)
+  - Price Range: ₱180 - ₱220
+  - Average: ₱203.33
+  - Best For: Lunch, Quick meals
+
+Desserts: 2 items (14%)
+  - Price Range: ₱140 - ₱150
+  - Average: ₱145.00
+  - Best For: Sweet treats, Endings
+
+================================================================================
+🚀 HOW TO INSERT FOOD ITEMS
+================================================================================
+
+METHOD 1: BULK INSERT PAGE (RECOMMENDED)
+1. Log in to Admin Panel
+2. Click "Manage Menu"
+3. Click "Bulk Insert Food Items"
+4. Review all 14 items
+5. Click "Insert All Food Items"
+6. Verify items appear
+
+METHOD 2: SQL SCRIPT
+1. Open phpMyAdmin
+2. Select bite_and_brew_cafe database
+3. Go to SQL tab
+4. Copy content from INSERT_FOOD_ITEMS.sql
+5. Paste and execute
+
+METHOD 3: MANUAL ADDITION
+1. Log in to Admin Panel
+2. Click "Manage Menu"
+3. Click "Add New Item"
+4. Fill in each field
+5. Click "Add Item"
+6. Repeat for each item
+
+================================================================================
+📁 FILES PROVIDED
+================================================================================
+
+1. INSERT_FOOD_ITEMS.sql
+   - SQL script with all 14 items
+   - Can be imported directly into database
+   - Location: /INSERT_FOOD_ITEMS.sql
+
+2. bulk_insert_food_items.php
+   - PHP page for bulk insertion
+   - User-friendly interface
+   - Shows all items before insertion
+   - Location: /admin/bulk_insert_food_items.php
+
+3. FOOD_ITEMS_GUIDE.md
+   - Detailed documentation
+   - Item descriptions and prices
+   - Management instructions
+   - Location: /FOOD_ITEMS_GUIDE.md
+
+4. FOOD_ITEMS_QUICK_REFERENCE.txt
+   - Quick lookup guide
+   - Price breakdown
+   - Category information
+   - Location: /FOOD_ITEMS_QUICK_REFERENCE.txt
+
+================================================================================
+✅ VERIFICATION CHECKLIST
+================================================================================
+
+After inserting items, verify:
+
+□ All 14 items appear in "Manage Menu"
+□ Prices are correct (₱120 - ₱450)
+□ Categories are properly assigned
+□ Descriptions display correctly
+□ Items appear on public menu page
+□ Items can be added to cart
+□ Edit/Delete functions work
+□ No duplicate items exist
+□ All categories are represented
+□ Appetizers section has 3 items
+□ Main Course section has 6 items
+□ Sandwiches section has 3 items
+□ Desserts section has 2 items
+
+================================================================================
+💡 TIPS
+================================================================================
+
+1. BACKUP DATABASE
+   - Always backup before bulk operations
+   - Use phpMyAdmin export feature
+
+2. VERIFY PRICES
+   - Check prices match your business model
+   - Update if needed in Manage Menu
+
+3. ADD IMAGES
+   - Consider adding item images
+   - Improves user experience
+   - Can be done in Manage Menu
+
+4. MONITOR POPULARITY
+   - Track which items sell best
+   - Adjust menu based on sales
+   - Add seasonal items regularly
+
+5. KEEP DESCRIPTIONS UPDATED
+   - Update descriptions seasonally
+   - Highlight special ingredients
+   - Keep descriptions concise
+
+6. DIETARY OPTIONS
+   - Highlight vegetarian options
+   - Mark spicy items
+   - Note allergen information
+
+================================================================================
+🔐 DATABASE INFORMATION
+================================================================================
+
+Table: menu_items
+Fields:
+  - item_id (INT, Primary Key, Auto Increment)
+  - name (VARCHAR 255)
+  - description (TEXT)
+  - price (DECIMAL 10,2)
+  - category (VARCHAR 100)
+  - created_at (TIMESTAMP)
+
+Sample Query:
+  SELECT * FROM menu_items WHERE category='Main Course' ORDER BY price;
+
+================================================================================
+📞 TROUBLESHOOTING
+================================================================================
+
+ITEMS NOT APPEARING:
+1. Check database connection
+2. Verify items table exists
+3. Check for SQL errors
+4. Clear browser cache
+
+PRICES SHOWING INCORRECTLY:
+1. Check price format (should be decimal)
+2. Verify currency symbol in display
+3. Check formatting in menu.php
+
+DUPLICATE ITEMS:
+1. Check for duplicate entries
+2. Delete duplicates from Manage Menu
+3. Re-run insertion if needed
+
+CATEGORIES NOT SHOWING:
+1. Verify category names are correct
+2. Check category filter in menu.php
+3. Ensure categories are properly assigned
+
+================================================================================
+🎁 COMBO SUGGESTIONS
+================================================================================
+
+Consider creating combo deals:
+
+APPETIZER + MAIN + DESSERT:
+  - Wings + Salmon + Cheesecake: ₱750
+  - Garlic Bread + Steak + Lava Cake: ₱720
+
+SANDWICH + DRINK + DESSERT:
+  - Club Sandwich + Drink + Dessert: ₱400
+
+MAIN COURSE + SALAD + DRINK:
+  - Fried Chicken + Salad + Drink: ₱450
+
+================================================================================
+📊 DIETARY OPTIONS
+================================================================================
+
+Vegetarian Options:
+  - Vegetarian Buddha Bowl: ₱280.00
+  - Grilled Cheese & Tomato: ₱180.00
+  - Garlic Bread Platter: ₱120.00
+
+Seafood Options:
+  - Grilled Salmon Fillet: ₱420.00
+  - Shrimp Pad Thai: ₱350.00
+
+Meat Options:
+  - Beef Steak: ₱450.00
+  - Crispy Fried Chicken: ₱300.00
+  - Chicken Alfredo: ₱320.00
+
+Spicy Options:
+  - Chicken Wings Combo: ₱180.00
+  - Spicy Chicken Wrap: ₱210.00
+  - Shrimp Pad Thai: ₱350.00
+
+================================================================================
+Status: ✅ COMPLETE - 14 FOOD ITEMS READY
+Last Updated: November 22, 2025
+Version: 1.0 - Initial Food Items
+================================================================================
